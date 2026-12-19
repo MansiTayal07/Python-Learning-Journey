@@ -18,3 +18,15 @@ print(np.pi) #returns upto 10 decimal places
 #Area using given radii
 radii = np.array([1,2,3])
 print(np.pi * radii**2)
+
+#Element wise arithmetic
+array1=np.array([1,2,3])
+array2=np.array([4,5,6])
+print(array1+array2)
+print(array1 *array2)
+
+#Comparison Operator
+marks= np.array([99,100,98,99.5])
+print(marks == 100)
+marks[marks<=99] = 0
+print(marks)
