@@ -1,2 +1,2 @@
-# Python-Learning-Journey
-My daily python practice and learning.
+# Numpy Learning
+My Numpy learning dairy.
