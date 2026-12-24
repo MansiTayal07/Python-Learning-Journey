@@ -1,2 +1,1 @@
-# Numpy Learning
-My Numpy learning dairy.
+#Python Learning journey
